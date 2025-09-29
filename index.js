@@ -1,5 +1,4 @@
 const { Client, GatewayIntentBits } = require("discord.js");
-require("dotenv").config();
 
 const client = new Client({
   intents: [
@@ -14,7 +13,6 @@ client.once("ready", () => {
   console.log(`✅ Бот запущен как ${client.user.tag}`);
 });
 
-// Функция для парсинга времени (например 10m, 1h)
 function parseDuration(str) {
   if (!str) return null;
   const m = str.match(/^(\d+)([smhd])$/);
